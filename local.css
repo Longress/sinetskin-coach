@@ -19,9 +19,13 @@ html{scroll-padding-top:100px}header{position:fixed;top:0;left:0;z-index:50;back
 @media(max-width:700px){.cookie-notice{right:12px;bottom:12px;width:calc(100% - 24px);padding:14px;gap:12px}.cookie-notice p{font-size:13px}.cookie-notice button{padding:10px 12px}.cookie-notice-visible{padding-bottom:145px}footer .policy-link{font-size:14px}}
 
 /* Keep the mobile coach portrait compact, overriding the HTML image height. */
+.coach-image img{height:auto}
 @media(max-width:700px){
   .coach{gap:24px;padding-top:48px;padding-bottom:48px}
   .coach-image{width:100%;max-width:360px;margin:12px auto 0}
   .coach-image::before{top:-12px;left:-12px}
   .coach-image img{height:clamp(240px,65vw,280px);aspect-ratio:auto;object-fit:cover;object-position:50% 18%}
 }
+
+/* Give service titles enough room between lines and letters. */
+.price-card h3{line-height:1.25;letter-spacing:0}
